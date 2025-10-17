@@ -1,0 +1,350 @@
+/* Style Kerangka Secara Umum */
+html {
+    scroll-behavior: smooth;
+    font-family: sans-serif;
+    caret-color: transparent;
+}
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+/* Seluruh Komponen Pada Header */
+.logo {
+    display: flex; /* Use flexbox */
+    align-items: center; /* Align items vertically */
+    gap: 20px;
+    padding-left: 20px;
+}
+.logo img {
+    width: 75px; /* Set the width of the logo */
+    margin-right: 10px; /* Add some space between the image and title */
+}
+.logo h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #FAFAF2;
+}
+header nav {
+    display: flex;
+    justify-content: flex-start;
+}
+header nav a {
+    color:#FAFAF2;
+    text-decoration:none;
+    font-weight: bold;
+    margin: 0 20px;
+}
+#navbar {
+    background-color: #87CEFA; /* Soft blue color without transparency */
+    color: #FAFAF2;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    border-bottom: 2px solid #FAFAF2;
+    font-family: 'Montserrat', sans-serif;
+    transition: background-color 0.3s ease; /* Smooth transition for background color */
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+.title {
+    flex: 1;
+    text-align: center;
+}
+.title h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #FAFAF2;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    width: 70px;
+    margin-right: 15px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    margin-left: 25px;
+}
+nav ul li a {
+    color: #FAFAF2;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+nav ul li a:hover {
+    color: #333;
+}
+.logo h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+nav ul li:first-child {
+    margin-left: 0;
+}
+nav ul li a {
+    color: #FAFAF2;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative; /* Needed for pseudo-element positioning */
+}
+nav ul li a::before {
+    content: '';
+    position: absolute;
+    top: -7px; /* Move the pseudo-element up by half of the hover size */
+    left: -7px; /* Move the pseudo-element left by half of the hover size */
+    width: calc(100% + 14px); /* Expand the width by 14 pixels (7px on each side) */
+    height: calc(100% + 14px); /* Expand the height by 14 pixels (7px on each side) */
+    background-color: #87CEFA; /* Background color without transparency */
+    border-radius: 10px; /* Rounded corners */
+    z-index: -1; /* Behind the text */
+    transition: background-color 0.3s ease; /* Smooth transition for background color */
+}
+nav ul li a:hover::before {
+    background-color: #FAFAF2; /* Adjusted hover color without transparency */
+}
+nav ul li a:hover {
+    color: #87CEFA; /* Adjusted font color to match hover color */
+}
+.hero-section {
+    margin-top: 60px; /* Adjust margin to make room for fixed navbar */
+    background-image: 
+    url('asset/DUSPPG.jpeg');/* Replace 
+'city-background.jpg' with your image */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    }
+
+.hero-content {
+    max-width: 1800px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #FAFAF2;
+}
+.about-section{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(#FAFAF2, rgba(107, 106, 106, 0.212)), url('asset/SPPG.jpeg');
+    background-position: center;
+    background-size: cover;
+    padding-left: 8%;
+    padding-right: 8%;
+    padding-top: 5%;
+    box-sizing: border-box;
+    flex-basis: 50%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    display:flex;
+}
+
+span2{
+    color: #fff;
+    font-size: 24px;
+    text-align:justify;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    line-height: 30px;
+    box-sizing: border-box;
+    padding: auto;
+}
+
+.pic{
+    width: 400px;
+    height: 440px;
+    padding: 30px 35px;
+    box-sizing: border-box;
+    cursor: pointer;
+    background-position: right;
+    background-size: cover;
+    float: left;
+    bottom: 47px;
+    position: relative;
+    border-radius: 50px;
+}
+/* Map Section */
+/* Map Section */
+.map-section{
+    width: 100%;
+    height: 250%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    color: #DCDCDC;
+    flex-direction: column;
+    background-position: center;
+    background-size: cover;
+    padding-top: 2%;
+    padding-left: 10%;
+    padding-right: 10%;
+    box-sizing: border-box;
+   background-color: #DCDCDC;
+    background-size: cover;
+    }
+  
+    h2{
+        color: #000000;
+        margin-bottom: 60px;
+        margin-top: 30px;
+        text-align: center;
+        font-size: 25px;
+        border-radius: 2px;
+        background-color: #e2070700;
+        }
+    
+    iframe{
+        width: 70em;
+        height: 30em;
+        padding-top: 0cm;
+        margin-top: 1px;
+        align-items: center;
+        margin-bottom: 1em;
+    }
+  
+/* Data Section Styles */
+#data-section {
+    background-color: #DCDCDC;
+    padding: 20px ;
+  }
+  #data-section .container {
+    display: flex;
+    flex-direction: column;
+    margin-left: 0;
+    margin-right: 0;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px; 
+  }
+  #data-section {
+    background-color: #DCDCDC;
+    padding: 30px 0;
+}
+
+.data-box {
+    display: flex;
+    background-color: #87CEFA;
+    border-radius: 50px;
+    padding: 40px;
+    max-width: 1100px; /* <--- Batasi lebar kontainer */
+    margin: 0 auto; /* <--- Posisikan ke tengah */
+    align-items: center;
+    gap: 40px;
+}
+
+.map-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.map-frame {
+    width: 100%;
+    max-width: 450px;
+    height: 400px;
+    border: none;
+    border-radius: 15px;
+}
+
+.map-right {
+    flex: 1.2;
+    color: white;
+}
+
+.map-right h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.map-right p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    color: white;
+}
+
+.info-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.info-table td:first-child {
+    font-weight: bold;
+    width: 40%;
+}
+/* Author Section */
+#author-section {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    font-family: 'Montserrat', sans-serif;
+    text-align: justify;
+}
+.author-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.author-content h2 {
+    text-align: center;
+}
+.author-name {
+    text-align: center; /* Center-align only the author's name */
+}
+.profile-picture {
+    height: 100px;
+    width: auto;
+    border-radius: 50%;
+    margin: 0 auto 20px; /* Center the picture horizontally and add margin at the bottom */
+    display: block; /* Ensure it behaves as a block element */
+}
+#footer {
+    background-color: #87CEFA;
+    color: #FAFAF2;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Montserrat', sans-serif;
+    flex-shrink: 0;
+}
+    

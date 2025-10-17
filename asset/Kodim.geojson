@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "Kodim",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32748" } },
+"features": [
+{ "type": "Feature", "properties": { "Id": 0 }, "geometry": { "type": "Point", "coordinates": [ 858267.622149739065208, 9243462.00566210411489 ] } }
+]
+}

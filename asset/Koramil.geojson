@@ -1,0 +1,24 @@
+{
+"type": "FeatureCollection",
+"name": "Koramil",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32748" } },
+"features": [
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Majalengka" }, "geometry": { "type": "Point", "coordinates": [ 858005.247807246167213, 9243158.317565964534879 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Maja" }, "geometry": { "type": "Point", "coordinates": [ 865743.002866096212529, 9236738.634643238037825 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Argapura" }, "geometry": { "type": "Point", "coordinates": [ 866066.260845946380869, 9235682.828614953905344 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Cikijing" }, "geometry": { "type": "Point", "coordinates": [ 871772.770163695444353, 9223208.272054934874177 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Talaga" }, "geometry": { "type": "Point", "coordinates": [ 865948.26279099623207, 9227398.389207080006599 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Bantarujeg" }, "geometry": { "type": "Point", "coordinates": [ 858109.615109990700148, 9228598.694556599482894 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Lemahsugih" }, "geometry": { "type": "Point", "coordinates": [ 850283.489041071617976, 9223929.84771890565753 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Sukahaji" }, "geometry": { "type": "Point", "coordinates": [ 863226.812114121043123, 9245261.75536297634244 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Rajagaluh" }, "geometry": { "type": "Point", "coordinates": [ 869517.293445083429106, 9249567.857725182548165 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Leuwimunding" }, "geometry": { "type": "Point", "coordinates": [ 868714.281422391999513, 9251685.322376769036055 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Sumber Jaya" }, "geometry": { "type": "Point", "coordinates": [ 867138.155353466281667, 9257531.964278409257531 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Jatiwangi" }, "geometry": { "type": "Point", "coordinates": [ 860566.421376647427678, 9254532.906196953728795 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Ligung" }, "geometry": { "type": "Point", "coordinates": [ 862734.950713735888712, 9263532.197112336754799 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Dawuan" }, "geometry": { "type": "Point", "coordinates": [ 853604.127083610743284, 9251449.514933792874217 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Kadipaten" }, "geometry": { "type": "Point", "coordinates": [ 850803.024092578445561, 9250857.097588911652565 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Jati tijuh" }, "geometry": { "type": "Point", "coordinates": [ 857223.877739784540609, 9264310.317363755777478 ] } },
+{ "type": "Feature", "properties": { "Id": 0, "Koramil": "Kertajati" }, "geometry": { "type": "Point", "coordinates": [ 852689.448201727354899, 9260865.23146859370172 ] } }
+]
+}
